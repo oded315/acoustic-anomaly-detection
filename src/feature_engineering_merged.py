@@ -76,6 +76,7 @@ def process_audio_file(file_path):
     
     # 2. Extract Features
     features = {}
+    # hi daniel
     features.update(get_zcr_features(y))
     features.update(get_fft_features(y))
     features.update(get_mfcc_features(y, sr))
